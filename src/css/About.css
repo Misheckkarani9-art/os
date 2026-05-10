@@ -1,0 +1,106 @@
+/* ================= GLOBAL ================= */
+.about-wrapper {
+  font-family: "Segoe UI", sans-serif;
+  background: #0b1220;
+  color: #ffffff;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+/* ================= HERO ================= */
+.hero-section {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #111827, #0f172a);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.hero-section h1 {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #facc15; /* gold luxury touch */
+  margin-bottom: 15px;
+}
+
+.hero-section p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 18px;
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+/* ================= INFO SECTION ================= */
+.info-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 60px 40px;
+}
+
+/* ================= INFO CARD ================= */
+.info-card {
+  background: #111827;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  transition: 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.info-card:hover {
+  transform: translateY(-8px);
+  border-color: #22c55e;
+}
+
+.info-card h2 {
+  color: #22c55e;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.info-card p {
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ================= BOTTOM SECTION ================= */
+.bottom-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #0f172a, #111827);
+  margin-top: 40px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.bottom-section h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #facc15;
+}
+
+.bottom-section p {
+  max-width: 750px;
+  margin: auto;
+  color: #cbd5e1;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .info-section {
+    grid-template-columns: 1fr;
+    padding: 30px 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 32px;
+  }
+
+  .hero-section p {
+    font-size: 16px;
+  }
+}

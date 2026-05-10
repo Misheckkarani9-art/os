@@ -1,0 +1,190 @@
+
+/* 🌌 FIXED NAVBAR (DOES NOT MOVE ON SCROLL) */
+.navbar {
+  position: fixed;   /* ✅ THIS IS THE KEY */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 25px;
+
+  background: linear-gradient(135deg, #0b0b0b, #1a1a2e);
+
+  box-shadow: 0 0 15px rgba(0, 255, 200, 0.15),
+              0 0 35px rgba(0, 255, 200, 0.08);
+
+  border-bottom: 1px solid rgba(0, 255, 200, 0.2);
+
+  height: 150px;
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 220px;
+  height: 210px;
+  border-radius: 100%;
+}
+
+.logo span {
+  color: #00ffd5;
+  font-size: 20px;
+  font-weight: bold;
+  text-shadow: 0 0 10px #05ddb9;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #00ffd5;
+  text-shadow: 0 0 10px #00ffd5;
+}
+
+/* underline animation */
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #00ffd5;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #00ffd5;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+/* RIGHT SIDE */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* CART */
+.cart {
+  font-size: 22px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart:hover {
+  color: #00ffd5;
+  text-shadow: 0 0 10px #00ffd5;
+}
+
+/* PROFILE */
+.profile-img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #00ffd5;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00ffd5;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  color: rgb(147, 243, 52);
+
+  background: #6d6c6c;
+  border-radius: 10px;
+
+  box-shadow: 0 0 20px rgba(0, 255, 200, 0.2);
+}
+
+.dropdown a {
+  display: block;
+  padding: 10px;
+  color: rgb(241, 13, 13);
+  text-decoration: none;
+}
+
+.dropdown a:hover {
+  background: #02ecc5;
+  color: rgb(236, 15, 15);
+}
+
+/* MOBILE */
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  color: #00ffd5;
+  cursor: pointer;
+}
+
+/* IMPORTANT: push page content down because navbar is fixed */
+body {
+  padding-top: 80px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background: #0b0b0b;
+    padding: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+.cart-link {
+  position: relative;
+  display: inline-block;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}

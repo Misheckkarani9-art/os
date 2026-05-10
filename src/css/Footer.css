@@ -1,0 +1,150 @@
+/* ================= FOOTER BASE ================= */
+.footer {
+  background: #0b1220;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  padding: 0;
+}
+
+/* ================= MARQUEE BAR ================= */
+.footer-marquee {
+  background: #050a14; /* darker premium strip */
+  padding: 12px 0;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* ================= MOVING TRACK ================= */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: scroll-left 18s linear infinite;
+}
+
+/* ================= MARQUEE TEXT ================= */
+.marquee-track span {
+  color: #facc15;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+
+  /* ✨ GLOW EFFECT */
+  text-shadow:
+    0 0 5px #facc15,
+    0 0 10px #facc15,
+    0 0 20px #f59e0b;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* ================= FOOTER CONTAINER ================= */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+/* ================= BOX ================= */
+.footer-box h3 {
+  color: #facc15;
+  margin-bottom: 15px;
+}
+
+.footer-box p {
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ================= LINKS ================= */
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li {
+  margin-bottom: 10px;
+}
+
+.footer-box ul li a {
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+  color: #22c55e;
+  padding-left: 5px;
+}
+
+/* ================= SOCIAL ================= */
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.social {
+  padding: 8px 12px;
+  background: #111827;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.05);
+  transition: 0.3s;
+}
+
+.social:hover {
+  transform: scale(1.05);
+}
+
+.facebook:hover {
+  background: #1877f2;
+}
+
+.instagram:hover {
+  background: #e1306c;
+}
+
+.whatsapp:hover {
+  background: #25d366;
+}
+
+/* ================= BOTTOM ================= */
+.footer-bottom {
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-links {
+    align-items: center;
+  }
+}

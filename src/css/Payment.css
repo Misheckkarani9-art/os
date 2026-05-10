@@ -1,0 +1,184 @@
+/* ================= CONTAINER ================= */
+.pay-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ================= BOX ================= */
+.pay-box {
+  width: 90%;
+  max-width: 1100px;
+  display: flex;
+  background: #0b1220;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+/* ================= LEFT ================= */
+.pay-left {
+  flex: 1;
+  padding: 30px;
+  color: white;
+  background: #111827;
+}
+
+.pay-left h2 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.pay-sub {
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+.pay-image-box img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.pay-total {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+  color: #22c55e;
+}
+
+/* ================= CART ITEMS ================= */
+.pay-items {
+  margin-top: 20px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.pay-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1f2937;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+}
+
+.pay-item img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* ================= RIGHT ================= */
+.pay-right {
+  flex: 1;
+  padding: 30px;
+  background: #0f172a;
+  color: white;
+}
+
+.pay-right h3 {
+  margin-bottom: 20px;
+}
+
+/* ================= INPUT ================= */
+.pay-right input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #1e293b;
+  color: white;
+}
+
+/* ================= BUTTON ================= */
+.pay-right button {
+  width: 100%;
+  padding: 12px;
+  background: #22c55e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pay-right button:hover {
+  background: #16a34a;
+}
+
+/* ================= SUCCESS / ERROR ================= */
+.success {
+  background: #16a34a;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.error {
+  background: #dc2626;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* ================= EMPTY ================= */
+.pay-empty {
+  text-align: center;
+  padding: 50px;
+}
+
+.pay-empty button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #22c55e;
+  border: none;
+  color: white;
+  border-radius: 8px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .pay-box {
+    flex-direction: column;
+  }
+}
+.pay-box {
+  position: relative; /* 🔥 IMPORTANT FIX */
+}
+
+/* BACK BUTTON */
+.back-btn {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+
+  background: #22c55e;
+  color: white;
+
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+
+  font-weight: bold;
+  cursor: pointer;
+
+  z-index: 9999; /* 🔥 ensures visibility */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.back-btn:hover {
+  background: #16a34a;
+  transform: scale(1.05);
+}
