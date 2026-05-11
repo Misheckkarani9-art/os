@@ -21,6 +21,8 @@ import Profile from './components/Profile';
 import About from './components/About';
 import ContactUs from './components/Contact';
 import Cart from './components/Cart';
+import ChatBox from './components/Chatbox';
+
 
 
 
@@ -56,12 +58,17 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<ContactUs/>}/>
           <Route path='/cart' element={<Cart/>}/>
+          <Route path='/chartbox' element={<ChatBox/>}/>
+
        
         
          
          
           
         </Routes>
+         <>
+      <ChatBox />
+    </>
 
        <Footer/>
       </div>
@@ -70,3 +77,5 @@ function App() {
 }
 
 export default App;
+
+

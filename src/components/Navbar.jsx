@@ -67,7 +67,6 @@ const Navbar = () => {
             {openProfile && (
               <div className="dropdown">
                 <a href="/profile">My Profile</a>
-                <a href="/settings">Settings</a>
                 <a href="/signin">Sign In</a>
                 <a href="/signup">Sign Up</a>
               </div>
