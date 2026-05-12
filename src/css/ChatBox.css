@@ -5,8 +5,8 @@
   right: 25px;
   width: 55px;
   height: 55px;
-  background: #4f46e5;
-  color: white;
+  background: #46464e;
+  color: rgb(247, 109, 212);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -40,8 +40,8 @@
 
 /* ================= HEADER ================= */
 .chat-header {
-  background: #4f46e5;
-  color: white;
+  background: #3a3a3b;
+  color: rgb(248, 211, 47);
   padding: 10px;
   font-weight: bold;
   display: flex;
@@ -74,7 +74,7 @@
 }
 
 .msg.user {
-  background: #4f46e5;
+  background: #48484b;
   color: white;
   margin-left: auto;
 }
@@ -106,7 +106,7 @@
   margin-left: 6px;
   padding: 8px 12px;
   border: none;
-  background: #4f46e5;
+  background: #666668;
   color: white;
   border-radius: 50%;
   cursor: pointer;
